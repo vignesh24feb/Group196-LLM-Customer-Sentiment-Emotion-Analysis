@@ -1,0 +1,21 @@
+import json
+from pathlib import Path
+import pandas as pd,plotly.express as px,streamlit as st
+st.set_page_config(page_title='Customer Support Sentiment',layout='wide')
+st.title('Customer Support | Sentiment & Emotion Dashboard')
+st.caption('Local LLM results. Confidence scores are model estimates, not calibrated probabilities.')
+path=Path('outputs/results.json')
+if not path.exists():st.info('Run python run_analysis.py first to generate outputs/results.json');st.stop()
+rows=json.loads(path.read_text(encoding='utf-8'))
+if not rows:st.warning('No valid results yet.');st.stop()
+df=pd.DataFrame(rows)
+a,b,c=st.columns(3);a.metric('Conversations analyzed',len(df));b.metric('Escalations flagged',int(df.escalation_flag.sum()));c.metric('Negative conversations',int((df.conversation_sentiment=='Negative').sum()))
+x,y=st.columns(2)
+with x:st.plotly_chart(px.histogram(df,x='conversation_sentiment',color='conversation_sentiment',title='Conversation sentiment'),use_container_width=True)
+with y:st.plotly_chart(px.histogram(df,x='issue_category',color='escalation_flag',barmode='group',title='Escalation by issue category'),use_container_width=True)
+st.plotly_chart(px.histogram(df,x='sentiment_trend',color='sentiment_trend',title='Sentiment trends'),use_container_width=True)
+ids=df.conversation_id.tolist();chosen=st.selectbox('Inspect conversation',ids);row=next(x for x in rows if x['conversation_id']==chosen)
+st.subheader('Message-level sentiment and evidence')
+st.dataframe(pd.DataFrame(row['message_analysis']),use_container_width=True)
+st.json({k:v for k,v in row.items() if k!='message_analysis'})
+st.download_button('Download all JSON results',json.dumps(rows,indent=2),file_name='results.json',mime='application/json')

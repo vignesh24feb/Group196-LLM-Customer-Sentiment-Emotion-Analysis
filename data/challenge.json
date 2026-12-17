@@ -1,0 +1,27 @@
+[
+  {
+    "conversation_id": "CHALLENGE-001",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I have contacted you three times about the incorrect charge. Nobody has resolved it."
+      },
+      {
+        "speaker": "agent",
+        "text": "I understand. I will check the transaction."
+      },
+      {
+        "speaker": "customer",
+        "text": "You said that yesterday too. I am extremely disappointed and want this corrected immediately."
+      },
+      {
+        "speaker": "agent",
+        "text": "I have now raised a billing investigation."
+      },
+      {
+        "speaker": "customer",
+        "text": "Fine, but I will wait only until tomorrow for an update."
+      }
+    ]
+  }
+]

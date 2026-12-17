@@ -1,0 +1,1052 @@
+[
+  {
+    "conversation_id": "SUP-001",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I am confused about incorrect charge."
+      },
+      {
+        "speaker": "agent",
+        "text": "Let me explain."
+      },
+      {
+        "speaker": "customer",
+        "text": "I still do not understand the next step."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will send clear instructions."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-002",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I am disappointed about package has not arrived."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will check."
+      },
+      {
+        "speaker": "customer",
+        "text": "This is the third time I have contacted you and it is still unresolved."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am opening a case."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-003",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "Please help with app keeps crashing."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am checking."
+      },
+      {
+        "speaker": "customer",
+        "text": "I need an update by tomorrow or I will file a complaint."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will escalate to a specialist."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-004",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "There is a problem: refund not received."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am investigating."
+      },
+      {
+        "speaker": "customer",
+        "text": "Okay, I will wait for your update."
+      },
+      {
+        "speaker": "agent",
+        "text": "I have initiated a refund review."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-005",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I need help with cannot access my account."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will investigate this."
+      },
+      {
+        "speaker": "customer",
+        "text": "Thanks, that fixed my problem."
+      },
+      {
+        "speaker": "agent",
+        "text": "The issue has been resolved."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-006",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I am confused about support has been unhelpful."
+      },
+      {
+        "speaker": "agent",
+        "text": "Let me explain."
+      },
+      {
+        "speaker": "customer",
+        "text": "I still do not understand the next step."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will send clear instructions."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-007",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I am disappointed about charged twice."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will check."
+      },
+      {
+        "speaker": "customer",
+        "text": "This is the third time I have contacted you and it is still unresolved."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am opening a case."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-008",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "Please help with late delivery."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am checking."
+      },
+      {
+        "speaker": "customer",
+        "text": "I need an update by tomorrow or I will file a complaint."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will escalate to a specialist."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-009",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "There is a problem: login page freezes."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am investigating."
+      },
+      {
+        "speaker": "customer",
+        "text": "Okay, I will wait for your update."
+      },
+      {
+        "speaker": "agent",
+        "text": "I have initiated a technical investigation."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-010",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I need help with refund still pending."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will investigate this."
+      },
+      {
+        "speaker": "customer",
+        "text": "Thanks, that fixed my problem."
+      },
+      {
+        "speaker": "agent",
+        "text": "The issue has been resolved."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-011",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I am confused about cannot access my account."
+      },
+      {
+        "speaker": "agent",
+        "text": "Let me explain."
+      },
+      {
+        "speaker": "customer",
+        "text": "I still do not understand the next step."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will send clear instructions."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-012",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I am disappointed about poor service."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will check."
+      },
+      {
+        "speaker": "customer",
+        "text": "This is the third time I have contacted you and it is still unresolved."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am opening a case."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-013",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "Please help with incorrect charge."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am checking."
+      },
+      {
+        "speaker": "customer",
+        "text": "I need an update by tomorrow or I will file a complaint."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will escalate to a specialist."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-014",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "There is a problem: package has not arrived."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am investigating."
+      },
+      {
+        "speaker": "customer",
+        "text": "Okay, I will wait for your update."
+      },
+      {
+        "speaker": "agent",
+        "text": "I have initiated a delivery update."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-015",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I need help with app keeps crashing."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will investigate this."
+      },
+      {
+        "speaker": "customer",
+        "text": "Thanks, that fixed my problem."
+      },
+      {
+        "speaker": "agent",
+        "text": "The issue has been resolved."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-016",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I am confused about refund still pending."
+      },
+      {
+        "speaker": "agent",
+        "text": "Let me explain."
+      },
+      {
+        "speaker": "customer",
+        "text": "I still do not understand the next step."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will send clear instructions."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-017",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I am disappointed about password reset failed."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will check."
+      },
+      {
+        "speaker": "customer",
+        "text": "This is the third time I have contacted you and it is still unresolved."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am opening a case."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-018",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "Please help with support has been unhelpful."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am checking."
+      },
+      {
+        "speaker": "customer",
+        "text": "I need an update by tomorrow or I will file a complaint."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will escalate to a specialist."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-019",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "There is a problem: charged twice."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am investigating."
+      },
+      {
+        "speaker": "customer",
+        "text": "Okay, I will wait for your update."
+      },
+      {
+        "speaker": "agent",
+        "text": "I have initiated a billing investigation."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-020",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I need help with late delivery."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will investigate this."
+      },
+      {
+        "speaker": "customer",
+        "text": "Thanks, that fixed my problem."
+      },
+      {
+        "speaker": "agent",
+        "text": "The issue has been resolved."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-021",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I am confused about app keeps crashing."
+      },
+      {
+        "speaker": "agent",
+        "text": "Let me explain."
+      },
+      {
+        "speaker": "customer",
+        "text": "I still do not understand the next step."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will send clear instructions."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-022",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I am disappointed about refund not received."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will check."
+      },
+      {
+        "speaker": "customer",
+        "text": "This is the third time I have contacted you and it is still unresolved."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am opening a case."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-023",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "Please help with cannot access my account."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am checking."
+      },
+      {
+        "speaker": "customer",
+        "text": "I need an update by tomorrow or I will file a complaint."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will escalate to a specialist."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-024",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "There is a problem: poor service."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am investigating."
+      },
+      {
+        "speaker": "customer",
+        "text": "Okay, I will wait for your update."
+      },
+      {
+        "speaker": "agent",
+        "text": "I have initiated a service review."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-025",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I need help with incorrect charge."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will investigate this."
+      },
+      {
+        "speaker": "customer",
+        "text": "Thanks, that fixed my problem."
+      },
+      {
+        "speaker": "agent",
+        "text": "The issue has been resolved."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-026",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I am confused about late delivery."
+      },
+      {
+        "speaker": "agent",
+        "text": "Let me explain."
+      },
+      {
+        "speaker": "customer",
+        "text": "I still do not understand the next step."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will send clear instructions."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-027",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I am disappointed about login page freezes."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will check."
+      },
+      {
+        "speaker": "customer",
+        "text": "This is the third time I have contacted you and it is still unresolved."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am opening a case."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-028",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "Please help with refund still pending."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am checking."
+      },
+      {
+        "speaker": "customer",
+        "text": "I need an update by tomorrow or I will file a complaint."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will escalate to a specialist."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-029",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "There is a problem: password reset failed."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am investigating."
+      },
+      {
+        "speaker": "customer",
+        "text": "Okay, I will wait for your update."
+      },
+      {
+        "speaker": "agent",
+        "text": "I have initiated a account recovery."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-030",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I need help with support has been unhelpful."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will investigate this."
+      },
+      {
+        "speaker": "customer",
+        "text": "Thanks, that fixed my problem."
+      },
+      {
+        "speaker": "agent",
+        "text": "The issue has been resolved."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-031",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I am confused about incorrect charge."
+      },
+      {
+        "speaker": "agent",
+        "text": "Let me explain."
+      },
+      {
+        "speaker": "customer",
+        "text": "I still do not understand the next step."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will send clear instructions."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-032",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I am disappointed about package has not arrived."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will check."
+      },
+      {
+        "speaker": "customer",
+        "text": "This is the third time I have contacted you and it is still unresolved."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am opening a case."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-033",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "Please help with app keeps crashing."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am checking."
+      },
+      {
+        "speaker": "customer",
+        "text": "I need an update by tomorrow or I will file a complaint."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will escalate to a specialist."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-034",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "There is a problem: refund not received."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am investigating."
+      },
+      {
+        "speaker": "customer",
+        "text": "Okay, I will wait for your update."
+      },
+      {
+        "speaker": "agent",
+        "text": "I have initiated a refund review."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-035",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I need help with cannot access my account."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will investigate this."
+      },
+      {
+        "speaker": "customer",
+        "text": "Thanks, that fixed my problem."
+      },
+      {
+        "speaker": "agent",
+        "text": "The issue has been resolved."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-036",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I am confused about support has been unhelpful."
+      },
+      {
+        "speaker": "agent",
+        "text": "Let me explain."
+      },
+      {
+        "speaker": "customer",
+        "text": "I still do not understand the next step."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will send clear instructions."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-037",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I am disappointed about charged twice."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will check."
+      },
+      {
+        "speaker": "customer",
+        "text": "This is the third time I have contacted you and it is still unresolved."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am opening a case."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-038",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "Please help with late delivery."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am checking."
+      },
+      {
+        "speaker": "customer",
+        "text": "I need an update by tomorrow or I will file a complaint."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will escalate to a specialist."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-039",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "There is a problem: login page freezes."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am investigating."
+      },
+      {
+        "speaker": "customer",
+        "text": "Okay, I will wait for your update."
+      },
+      {
+        "speaker": "agent",
+        "text": "I have initiated a technical investigation."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-040",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I need help with refund still pending."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will investigate this."
+      },
+      {
+        "speaker": "customer",
+        "text": "Thanks, that fixed my problem."
+      },
+      {
+        "speaker": "agent",
+        "text": "The issue has been resolved."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-041",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I am confused about cannot access my account."
+      },
+      {
+        "speaker": "agent",
+        "text": "Let me explain."
+      },
+      {
+        "speaker": "customer",
+        "text": "I still do not understand the next step."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will send clear instructions."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-042",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I am disappointed about poor service."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will check."
+      },
+      {
+        "speaker": "customer",
+        "text": "This is the third time I have contacted you and it is still unresolved."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am opening a case."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-043",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "Please help with incorrect charge."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am checking."
+      },
+      {
+        "speaker": "customer",
+        "text": "I need an update by tomorrow or I will file a complaint."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will escalate to a specialist."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-044",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "There is a problem: package has not arrived."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am investigating."
+      },
+      {
+        "speaker": "customer",
+        "text": "Okay, I will wait for your update."
+      },
+      {
+        "speaker": "agent",
+        "text": "I have initiated a delivery update."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-045",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I need help with app keeps crashing."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will investigate this."
+      },
+      {
+        "speaker": "customer",
+        "text": "Thanks, that fixed my problem."
+      },
+      {
+        "speaker": "agent",
+        "text": "The issue has been resolved."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-046",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I am confused about refund still pending."
+      },
+      {
+        "speaker": "agent",
+        "text": "Let me explain."
+      },
+      {
+        "speaker": "customer",
+        "text": "I still do not understand the next step."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will send clear instructions."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-047",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I am disappointed about password reset failed."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will check."
+      },
+      {
+        "speaker": "customer",
+        "text": "This is the third time I have contacted you and it is still unresolved."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am opening a case."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-048",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "Please help with support has been unhelpful."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am checking."
+      },
+      {
+        "speaker": "customer",
+        "text": "I need an update by tomorrow or I will file a complaint."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will escalate to a specialist."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-049",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "There is a problem: charged twice."
+      },
+      {
+        "speaker": "agent",
+        "text": "I am investigating."
+      },
+      {
+        "speaker": "customer",
+        "text": "Okay, I will wait for your update."
+      },
+      {
+        "speaker": "agent",
+        "text": "I have initiated a billing investigation."
+      }
+    ]
+  },
+  {
+    "conversation_id": "SUP-050",
+    "messages": [
+      {
+        "speaker": "customer",
+        "text": "I need help with late delivery."
+      },
+      {
+        "speaker": "agent",
+        "text": "I will investigate this."
+      },
+      {
+        "speaker": "customer",
+        "text": "Thanks, that fixed my problem."
+      },
+      {
+        "speaker": "agent",
+        "text": "The issue has been resolved."
+      }
+    ]
+  }
+]
